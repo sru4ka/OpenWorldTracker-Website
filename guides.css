@@ -18,7 +18,7 @@
 .appcta .get{white-space:nowrap;color:#fff;background:var(--grad);padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none}
 .tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
 .filter{flex:1;min-width:200px;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:11px 14px;font:inherit}
-.hidefound{color:var(--muted);font-size:15px;display:flex;gap:8px;align-items:center;cursor:pointer}
+.teaser{display:flex;align-items:center;gap:14px;background:var(--card);border:1px dashed rgba(255,92,147,.55);border-radius:16px;padding:14px 16px;margin:0 0 22px;color:#cfd0e6;text-decoration:none}.teaser:hover{border-style:solid}.teaser .ico{font-size:26px}.teaser b{color:var(--text)}.teaser .go{margin-left:auto;white-space:nowrap;font-weight:700;color:#ff86ad}
 .count{color:var(--muted);font-size:14px}
 .note{color:var(--muted);font-size:14px;margin:0 0 18px}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
